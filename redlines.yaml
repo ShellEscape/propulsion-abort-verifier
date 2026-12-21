@@ -1,0 +1,20 @@
+requirements:
+  - id: REQ-RED-001
+    title: Chamber over-pressure abort
+    signal: chamber_pressure_psi
+    max_psi: 450.0
+    debounce_ticks: 2
+    active_phase: [IGNITION, MAINSTAGE]
+    abort_severity: CRITICAL
+
+  - id: REQ-RED-002
+    title: Telemetry staleness detection
+    max_age_ms: 150
+    debounce_ticks: 3
+    active_phase: [PURGE, CHILL_IN, IGNITION, MAINSTAGE]
+    abort_severity: CRITICAL
+
+  - id: REQ-RED-003
+    title: Abort latch requires debounce before safing
+    min_clear_ticks_for_safe: 5
+    allow_direct_reset_from_abort: false
