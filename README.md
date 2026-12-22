@@ -6,5 +6,5 @@ you will be able to run this by CD into the directory folder itself. "py -m src_
 
 If you can change the properties such as floating point integer with PSI, you will be able to get some amazing and different scenarios in propulsion systems.
 
-# testing all protocols
+# Testing all protocols
 In Windows PowerShell you should be able to write "py -m unittest discover -s tests -v"
